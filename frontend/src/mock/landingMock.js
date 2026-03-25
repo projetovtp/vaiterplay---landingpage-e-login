@@ -1,31 +1,3 @@
-// Mock data for VaiTerPlay landing page
-
-export const mockFormSubmit = (formData) => {
-  // Simulate API call
-  return new Promise((resolve) => {
-    setTimeout(() => {
-      // Save to localStorage for demo purposes
-      const submissions = JSON.parse(localStorage.getItem('vtp_submissions') || '[]');
-      const newSubmission = {
-        id: Date.now(),
-        ...formData,
-        timestamp: new Date().toISOString()
-      };
-      submissions.push(newSubmission);
-      localStorage.setItem('vtp_submissions', JSON.stringify(submissions));
-      
-      resolve({
-        success: true,
-        message: 'Formulário enviado com sucesso! Entraremos em contato em breve.',
-        data: newSubmission
-      });
-    }, 1000);
-  });
-};
-
-export const getSubmissions = () => {
-  return JSON.parse(localStorage.getItem('vtp_submissions') || '[]');
-};
 
 // Mock FAQ data
 export const faqData = [

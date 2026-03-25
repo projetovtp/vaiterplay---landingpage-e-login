@@ -1,0 +1,272 @@
+
+.section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background: linear-gradient(
+      to bottom right,
+      #f9fafb,
+      rgba(239, 246, 255, 0.2) 50%,
+      rgba(255, 247, 237, 0.2)
+    );
+  }
+  
+
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  @media (min-width: 640px) {
+    .container {
+      max-width: 640px;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .container {
+      max-width: 768px;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .container {
+      max-width: 1024px;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  
+  @media (min-width: 1280px) {
+    .container {
+      max-width: 1280px;
+    }
+  }
+  
+  @media (min-width: 1536px) {
+    .container {
+      max-width: 1536px;
+    }
+  }
+  
+
+  .intro {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  
+
+  .heading {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 1.5rem;
+  }
+  
+  @media (min-width: 1024px) {
+    .heading {
+      font-size: 3rem;
+      line-height: 1;
+    }
+  }
+  
+  .accentWhatsapp {
+    color: #f5c800;
+  }
+  
+  .accentSistema {
+    color: #37648c;
+  }
+  
+  .accentOperacao {
+    color: #ff8219;
+  }
+
+  .stepsList {
+    max-width: 72rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .stepsList > * + * {
+    margin-top: 6rem;
+  }
+
+
+.stepGrid {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+  }
+  
+  @media (min-width: 1024px) {
+    .stepGrid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .stepGridReverse {
+      grid-auto-flow: dense;
+    }
+  
+    .stepGridReverse .stepBody {
+      grid-column: 2;
+    }
+  
+    .stepGridReverse .stepMedia {
+      grid-column: 1;
+      grid-row: 1;
+    }
+  }
+  
+  
+  .stepBody {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .stepNumberWrap {
+    display: inline-block;
+  }
+  
+
+  .stepNumber {
+    font-size: 4.5rem;
+    line-height: 1;
+    font-weight: 700;
+    opacity: 0.2;
+  }
+  
+
+  .stepTitleRow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+ 
+  .stepIconBox {
+    padding: 1rem;
+    border-radius: 1rem;
+  }
+  
+
+  .stepIcon {
+    width: 2rem;
+    height: 2rem;
+  }
+  
+  .stepTitle {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    font-weight: 700;
+    color: #111827;
+  }
+  
+  .stepDescription {
+    font-size: 1.25rem;
+    line-height: 1.625;
+    color: #4b5563;
+  }
+  
+  .stepImageFrame {
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  }
+  
+  .stepImage {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 500ms ease;
+  }
+  
+  .stepImageFrame:hover .stepImage {
+    transform: scale(1.05);
+  }
+
+
+.cta {
+    text-align: center;
+    margin-top: 4rem;
+    max-width: 42rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .ctaLead {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    color: #374151;
+    margin-bottom: 1.5rem;
+  }
+  
+  
+  .ctaButton {
+    width: 100%;
+    background-color: #ff8219;
+    color: #fff;
+    font-weight: 600;
+    padding: 1rem 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-radius: 0.75rem;
+    transition:
+      background-color 300ms ease,
+      transform 300ms ease,
+      box-shadow 300ms ease;
+    box-shadow: none;
+  }
+  
+  @media (min-width: 640px) {
+    .ctaButton {
+      width: auto;
+      padding: 1.5rem 2.5rem;
+      font-size: 1.125rem;
+      line-height: 1.75rem;
+    }
+  }
+  
+  .ctaButton:hover {
+    background-color: #e67415;
+    transform: scale(1.05);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  }
+
+  .ctaButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+    border: none;
+    font-family: inherit;
+    cursor: pointer;
+    background-color: #ff8219;
+    color: #fff;
+    font-weight: 600;
+    padding: 1rem 1rem;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    border-radius: 0.75rem;
+    text-align: center;
+    transition:
+      background-color 300ms ease,
+      transform 300ms ease,
+      box-shadow 300ms ease;
+    box-shadow: none;
+  }
+
+  .ctaButton:focus-visible {
+    outline: 2px solid transparent;
+    box-shadow:
+      0 0 0 2px #fff,
+      0 0 0 4px hsl(var(--ring));
+  }

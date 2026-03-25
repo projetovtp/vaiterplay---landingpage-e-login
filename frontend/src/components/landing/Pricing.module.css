@@ -1,0 +1,318 @@
+.section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #ffffff;
+}
+
+.container {
+  width: 100%;
+  max-width: 80rem; /* ~ Tailwind container em telas grandes (ajuste se seu tailwind.config mudar o container) */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 4rem;
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.title {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 3rem;
+    line-height: 1;
+  }
+}
+
+.titleAccentJusta {
+  color: #f5c800;
+}
+
+.titleAccentPrevisivel {
+  color: #37648c;
+}
+
+.titleAccentProporcional {
+  color: #ff8219;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  color: #4b5563;
+}
+
+.calloutWrap {
+  max-width: 56rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.calloutCard {
+  background: linear-gradient(
+    to right,
+    rgba(55, 100, 140, 0.1),
+    rgba(245, 200, 0, 0.1),
+    rgba(255, 130, 25, 0.1)
+  );
+  border: 2px solid rgba(255, 130, 25, 0.2);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.calloutRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.calloutIconWrap {
+  flex-shrink: 0;
+  padding: 0.75rem;
+  background-color: #ff8219;
+  border-radius: 0.75rem;
+}
+
+.calloutIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #ffffff;
+}
+
+.calloutTitle {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.calloutBody {
+  color: #374151;
+  line-height: 1.625;
+}
+
+.planWrap {
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.planCard {
+  position: relative;
+  background: linear-gradient(to bottom right, #eff6ff, #ffffff);
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  border: 2px solid #dbeafe;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.planCard:hover {
+  border-color: #37648c;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  transform: translateY(-0.5rem);
+}
+
+.planHeader {
+  margin-bottom: 1.5rem;
+}
+
+.planIconWrap {
+  display: inline-flex;
+  padding: 1rem;
+  background-color: rgba(55, 100, 140, 0.1);
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.planIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: #37648c;
+}
+
+.planTitle {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.planSubtitle {
+  color: #4b5563;
+}
+
+.priceBlock {
+  margin-bottom: 1.5rem;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+}
+
+.priceValue {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  color: #37648c;
+}
+
+.priceLabel {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  color: #4b5563;
+  margin-left: 0.5rem;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.featureCheck {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  color: #37648c;
+}
+
+.featureText {
+  color: #374151;
+}
+
+.trustWrap {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.trustBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #f9fafb;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+}
+
+.trustIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #16a34a;
+}
+
+.trustText {
+  color: #374151;
+  font-weight: 500;
+}
+
+.ctaSection {
+  margin-top: 3rem;
+  background: linear-gradient(
+    to right,
+    rgba(255, 130, 25, 0.1),
+    rgba(55, 100, 140, 0.1)
+  );
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid rgba(255, 130, 25, 0.2);
+}
+
+.ctaTitle {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.ctaDescription {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.ctaButton {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: #ff8219;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  border-radius: 0.75rem;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: #e67415;
+  transform: scale(1.05);
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+@media (min-width: 640px) {
+  .ctaButton {
+    width: auto;
+    padding: 1.5rem 2.5rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+}
+
+.ctaButtonIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-left: 0.5rem;
+}

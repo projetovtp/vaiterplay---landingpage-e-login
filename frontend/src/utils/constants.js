@@ -17,6 +17,7 @@ export const MESES = [
 
 export const TOKEN_KEY = "vaiterplay_token";
 export const USER_KEY = "vaiterplay_usuario";
+
 export const ESTADOS_BR = [
   "AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS",
   "MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"

@@ -1,0 +1,279 @@
+/* section: py-20 bg-gradient-to-br from-gray-50 via-yellow-50/20 to-orange-50/20 */
+.section {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background: linear-gradient(
+    to bottom right,
+    #f9fafb,
+    rgb(254 252 232 / 0.2),
+    rgb(255 247 237 / 0.2)
+  );
+}
+
+/* container mx-auto px-4 sm:px-6 lg:px-8 — container padrão Tailwind + paddings */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+/* max-w-5xl mx-auto */
+.inner {
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* text-center mb-12 */
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* text-4xl lg:text-5xl font-bold text-gray-900 mb-6 */
+.title {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 3rem;
+    line-height: 1;
+  }
+}
+
+/* text-[#ff8219] */
+.titleAccent {
+  color: #ff8219;
+}
+
+/* text-xl text-gray-600 leading-relaxed */
+.subtitle {
+  font-size: 1.25rem;
+  line-height: 1.625;
+  color: #4b5563;
+}
+
+/* grid md:grid-cols-2 gap-6 mb-12 */
+.imageGrid {
+  display: grid;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .imageGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* relative rounded-2xl overflow-hidden shadow-xl group */
+.card {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* w-full h-[300px] object-cover transition-transform duration-500 group-hover:scale-105 */
+.cardImage {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 500ms ease;
+}
+
+.card:hover .cardImage {
+  transform: scale(1.05);
+}
+
+/* absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent */
+.cardOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgb(0 0 0 / 0.6),
+    rgb(0 0 0 / 0.2),
+    transparent
+  );
+  pointer-events: none;
+}
+
+/* absolute bottom-6 left-6 */
+.cardCaption {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+}
+
+/* text-white text-2xl font-bold */
+.cardTitle {
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+}
+
+/* flex flex-wrap justify-center gap-3 */
+.tagsRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* Badge: px-6 py-3 text-base bg-white border-2 border-gray-200 text-gray-700
+   hover:border/text/bg + transition + hover scale + shadow + cursor */
+.audienceBadge {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  background-color: #fff;
+  border: 2px solid #e5e7eb;
+  color: #374151;
+  cursor: default;
+  transition:
+    color 300ms ease,
+    background-color 300ms ease,
+    border-color 300ms ease,
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.audienceBadge:hover {
+  border-color: #ff8219;
+  color: #ff8219;
+  background-color: rgb(255 130 25 / 0.05);
+  transform: scale(1.1);
+  box-shadow:
+    0 10px 15px -3px rgb(0 0 0 / 0.1),
+    0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* mt-12 text-center */
+.ctaWrap {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+/* bg-white rounded-2xl p-8 shadow-lg border-2 border-[#37648c]/20 */
+.ctaCard {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 2px solid rgb(55 100 140 / 0.2);
+  box-shadow:
+    0 10px 15px -3px rgb(0 0 0 / 0.1),
+    0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* flex items-center justify-center mb-4 */
+.ctaHeadingRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/* w-8 h-8 text-[#ff8219] mr-3 */
+.ctaIcon {
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  color: #ff8219;
+  margin-right: 0.75rem;
+}
+
+/* text-2xl font-bold text-gray-900 */
+.ctaTitle {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* text-gray-600 mb-6 text-lg */
+.ctaText {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+/* Button: cores, padding responsivo, tipo, rounded, hover scale/shadow, largura */
+/* Button: cores, padding responsivo, tipo, rounded, hover scale/shadow, largura */
+.ctaButton {
+  cursor: pointer;
+  width: 100%;
+  background-color: #37648c;
+  color: #fff;
+  font-weight: 600;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  border-radius: 0.75rem;
+  transition:
+    background-color 300ms ease,
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.ctaButton:hover {
+  background-color: #2d5070;
+  transform: scale(1.05);
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+@media (min-width: 640px) {
+  .ctaButton {
+    width: auto;
+    padding: 1.5rem 2.5rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+}
